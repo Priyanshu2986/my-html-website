@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment - Flexbox Student Profile Card</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #ac7070;
+            margin: 20px;
+        }
+        h2
+        {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 250px;
+            text-align: center;
+        }
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            background-color: #ccc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            color: #fff;
+        }
+        .name {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .detail {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDF9mLFjXhzvSyigsjjzvsbxcLE8f0C8MD-PetSn7XXjrFbUzslXwuJkgY&s=10" alt="Image" class="avatar">
+            <div class="name">Jeet Kumar</div>
+            <div class="detail">B.tech - CSE</div>
+            <div class="detail">Roll No: 21CS1007</div>
+            <div class="detail">1st Year</div>
+        </div>
+        <div class ="card">
+            <div class="avatar">RK</div>
+            <div class="name">Rohit Kumar</div>
+            <div class="detail">B.tech - CSE</div>
+            <div class="detail">Roll No: 21CS1008</div>
+            <div class="detail">1st Year</div>
+        </div>
+        <div class ="card">
+            <div class="avatar">AR</div>
+            <div class="name">Asha Rani</div>
+            <div class="detail">B.tech - CSE</div>
+            <div class="detail">Roll No: 21CS1009</div>
+            <div class="detail">1st Year</div>
+        </div>
+    </div>
+</body>
+</html>

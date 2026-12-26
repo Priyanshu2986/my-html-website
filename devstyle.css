@@ -1,0 +1,49 @@
+/* generate body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    background-image: url('https://i.pinimg.com/236x/a8/e0/0f/a8e00fd2a7d4a561d5692d5167580624.jpg');
+    background-size: cover;
+}
+
+.box1{
+    width: 300px;
+    height: 200px;
+    background-color: #d7da18;
+    border: 1px solid #0e9ad6;
+    margin: 20px auto;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.box2{
+    width: 300px;
+    height: 200px;
+    background-color: #a03f8f;
+    border: 1px dashed #d31282;
+    margin: 20px auto;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.box3{
+    width: 300px;
+    height: 200px;
+    background-color: #267054;
+    border: 1px dotted #0ecb37;
+    margin: 20px auto;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.box4{
+    width: 300px;
+    height: 200px;
+    background-color: #231aa4;
+    border: 1px double #cb1313;
+    margin: 20px auto;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
