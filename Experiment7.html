@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 7 - Navigation Menu</title>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      background-color: #ffffff;
+      margin: 20px;
+    }
+
+    .page-box {
+      border: 1px solid #222222;
+      padding: 12px;
+      background-color: #ffffff;
+    }
+
+    /* block: full-width header section */
+    .header {
+      display: block;
+      width: 100%;
+      background-color: #d3d3d3;
+      text-align: center;
+      padding: 10px 0;
+      margin-bottom: 14px;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+
+    /* inline: text element inside the header line */
+    .brand-accent {
+      display: inline;
+      color: #d93025;
+    }
+
+    .nav-row {
+      margin-bottom: 10px;
+    }
+
+    /* float + inline-block behavior for horizontal menu items */
+    .nav-item {
+      display: inline-block;
+      float: left;
+      margin-right: 8px;
+      padding: 6px 10px;
+      text-decoration: none;
+      color: #1a3d7c;
+      font-size: 13px;
+      border: 1px solid transparent;
+    }
+
+    .nav-item.blue {
+      background-color: #b7d7e8;
+    }
+
+    .nav-item.green {
+      background-color: #9be79b;
+    }
+
+    .nav-item:hover {
+      border-color: #444444;
+    }
+
+    /* clear: separates the two floated rows and prevents overlap */
+    .clearfix {
+      clear: both;
+    }
+
+    .content-after {
+      clear: both;
+      padding-top: 6px;
+      font-size: 13px;
+      color: #333333;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-box">
+    <header class="header">
+      My <span class="brand-accent">Website</span> Navigation
+    </header>
+
+    <nav class="nav-row" aria-label="Primary Navigation">
+      <a href="#home" class="nav-item blue">Home</a>
+      <a href="#about" class="nav-item blue">About</a>
+      <a href="#services" class="nav-item blue">Services</a>
+      <a href="#contact" class="nav-item blue">Contact</a>
+    </nav>
+
+    <div class="clearfix"></div>
+
+    <nav class="nav-row" aria-label="User Navigation">
+      <a href="#dashboard" class="nav-item green">Dashboard</a>
+      <a href="#profile" class="nav-item green">Profile</a>
+      <a href="#messages" class="nav-item green">Messages</a>
+      <a href="#logout" class="nav-item green">Logout</a>
+    </nav>
+
+    <div class="content-after"></div>
+  </div>
+
+</body>
+</html>
