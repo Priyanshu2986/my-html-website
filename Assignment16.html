@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 16 - Select, Textarea and Buttons</title>
+</head>
+<body>
+  <h2>Course Inquiry Form</h2>
+  <form action="submit.html" method="post">
+    <label for="course">Choose Course:</label>
+    <select id="course" name="course">
+      <option value="">-- Select --</option>
+      <option value="cse">B.Tech CSE</option>
+      <option value="it">B.Tech IT</option>
+      <option value="ece">B.Tech ECE</option>
+    </select><br><br>
+
+    <label for="msg">Message:</label><br>
+    <textarea id="msg" name="message" rows="4" cols="35" placeholder="Write your query..."></textarea><br><br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    <button type="button" onclick="alert('Form checked!')">Help</button>
+  </form>
+</body>
+</html>

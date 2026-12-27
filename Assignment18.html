@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 18 - Student Admission Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #222; }
+    header, footer { background: #1e293b; color: #fff; text-align: center; padding: 14px; }
+    main { max-width: 600px; margin: 20px auto; background: #fff; padding: 20px; border-radius: 6px; border: 1px solid #d1d5db; }
+    fieldset { margin-bottom: 16px; border: 1px solid #9ca3af; padding: 12px; }
+    label { display: block; margin-top: 8px; font-weight: bold; }
+    input, select, textarea { width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box; }
+    .btn-row { display: flex; gap: 10px; }
+    button { flex: 1; padding: 10px; background: #0066cc; color: #fff; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+    button[type="reset"] { background: #6b7280; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Student Admission Portal</h1>
+    <p>Academic Session 2026–27</p>
+  </header>
+
+  <main>
+    <form action="submit.html" method="post" aria-label="Student Admission Form">
+      <fieldset>
+        <legend>Student Details</legend>
+
+        <label for="s-name">Full Name</label>
+        <input type="text" id="s-name" name="name" placeholder="Enter your full name" required>
+
+        <label for="s-email">Email Address</label>
+        <input type="email" id="s-email" name="email" placeholder="you@example.com" required>
+
+        <label for="s-phone">Mobile Number</label>
+        <input type="tel" id="s-phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+
+        <label for="s-dob">Date of Birth</label>
+        <input type="date" id="s-dob" name="dob" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Program Selection</legend>
+
+        <label for="s-branch">Branch</label>
+        <select id="s-branch" name="branch" required>
+          <option value="">-- Select Branch --</option>
+          <option value="cse">Computer Science &amp; Engineering</option>
+          <option value="it">Information Technology</option>
+          <option value="ece">Electronics &amp; Communication</option>
+        </select>
+
+        <label for="s-address">Permanent Address</label>
+        <textarea id="s-address" name="address" rows="3" placeholder="Enter your full address" required></textarea>
+      </fieldset>
+
+      <div class="btn-row">
+        <button type="submit">Submit Application</button>
+        <button type="reset">Clear Form</button>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Student Admission Portal</p>
+  </footer>
+</body>
+</html>

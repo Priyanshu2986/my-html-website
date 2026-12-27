@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 14 - Nested and Responsive Tables</title>
+  <style>
+    .table-wrapper { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; min-width: 500px; font-family: Arial, sans-serif; }
+    th, td { border: 1px solid #333; padding: 8px; text-align: center; }
+    .inner-table { width: 100%; min-width: 0; background-color: #f9fafb; }
+  </style>
+</head>
+<body>
+  <h2>Responsive Schedule with Nested Table</h2>
+  <div class="table-wrapper">
+    <table>
+      <tr>
+        <th>Day</th>
+        <th>Morning</th>
+        <th>Afternoon Lab Details</th>
+      </tr>
+      <tr>
+        <td>Monday</td>
+        <td>Mathematics &amp; Physics</td>
+        <td>
+          <table class="inner-table">
+            <tr><th>Batch</th><th>Lab</th></tr>
+            <tr><td>Batch A</td><td>DBMS Lab</td></tr>
+            <tr><td>Batch B</td><td>OS Lab</td></tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>

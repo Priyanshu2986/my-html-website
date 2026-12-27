@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 12 - Table with Header, Caption, Footer</title>
+  <style>
+    table { border-collapse: collapse; width: 60%; font-family: Arial, sans-serif; }
+    th, td { border: 1px solid #333; padding: 8px; text-align: center; }
+    thead { background-color: #222; color: #fff; }
+    tfoot { background-color: #f0f0f0; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <table>
+    <caption><b>Semester 1 Marks Summary</b></caption>
+    <thead>
+      <tr>
+        <th>Subject</th>
+        <th>Max Marks</th>
+        <th>Marks Obtained</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Mathematics</td><td>100</td><td>88</td></tr>
+      <tr><td>C Programming</td><td>100</td><td>92</td></tr>
+      <tr><td>Web Designing</td><td>100</td><td>95</td></tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td>Total</td>
+        <td>300</td>
+        <td>275</td>
+      </tr>
+    </tfoot>
+  </table>
+</body>
+</html>

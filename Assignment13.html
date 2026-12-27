@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 13 - Timetable (Rowspan &amp; Colspan)</title>
+  <style>
+    table { border-collapse: collapse; width: 85%; font-family: Arial, sans-serif; }
+    th, td { border: 1px solid #333; padding: 8px; text-align: center; }
+    th { background-color: #e5e7eb; }
+  </style>
+</head>
+<body>
+  <table>
+    <caption><h2>Weekly Class Timetable</h2></caption>
+    <tr>
+      <th>Day / Time</th>
+      <th>9:00 - 10:00</th>
+      <th>10:00 - 11:00</th>
+      <th>11:00 - 12:00</th>
+      <th>12:00 - 1:00</th>
+      <th>1:00 - 3:00</th>
+    </tr>
+    <tr>
+      <th>Monday</th>
+      <td>Maths</td>
+      <td>Physics</td>
+      <td rowspan="3"><b>Break</b></td>
+      <td>English</td>
+      <td>Web Design Lab</td>
+    </tr>
+    <tr>
+      <th>Tuesday</th>
+      <td colspan="2">C Programming Lab</td>
+      <td>Maths</td>
+      <td>Sports</td>
+    </tr>
+    <tr>
+      <th>Wednesday</th>
+      <td>Physics</td>
+      <td>English</td>
+      <td colspan="2">Mini Project Work</td>
+    </tr>
+  </table>
+</body>
+</html>

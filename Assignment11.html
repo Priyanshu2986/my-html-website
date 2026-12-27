@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 11 - Accessibility</title>
+  <style>
+    .skip-link { position: absolute; left: -9999px; }
+    .skip-link:focus { position: static; background: #000; color: #fff; padding: 6px; }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <h1>Accessible College Portal</h1>
+    <nav aria-label="Main Navigation">
+      <a href="#info">Info</a> | <a href="#form">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="info">
+      <h2>About</h2>
+      <img src="https://via.placeholder.com/240x120" alt="Campus building front view">
+      <p>Use proper headings, alt text, labels, and ARIA roles for screen readers.</p>
+    </section>
+
+    <form id="form" aria-labelledby="form-heading">
+      <h2 id="form-heading">Quick Feedback</h2>
+      <label for="user-email">Email Address:</label>
+      <input type="email" id="user-email" name="email" aria-required="true" required>
+      <button type="submit" aria-label="Submit feedback form">Submit</button>
+    </form>
+  </main>
+</body>
+</html>

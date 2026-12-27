@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 4 - Semantic vs Non-Semantic</title>
+</head>
+<body>
+  <header>
+    <h1>My Tech Blog</h1>
+    <nav>
+      <a href="#articles">Articles</a> | <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="articles">
+      <article>
+        <h2>Semantic HTML</h2>
+        <p>Tags like header, nav, main, article, and footer describe their meaning.</p>
+      </article>
+    </section>
+
+    <aside>
+      <h3>Sidebar Note</h3>
+      <p>Related links go inside &lt;aside&gt;.</p>
+    </aside>
+
+    <!-- Non-semantic wrapper -->
+    <div style="border:1px solid #999; padding:8px; margin-top:10px;">
+      This is a <span style="color:crimson;">non-semantic</span> container using &lt;div&gt; and &lt;span&gt;.
+    </div>
+  </main>
+
+  <footer id="about">
+    <p>&copy; 2026 My Tech Blog</p>
+  </footer>
+</body>
+</html>
